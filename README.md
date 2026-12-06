@@ -27,7 +27,7 @@ También: [valida-es](https://github.com/marcosvil01/valida-es) · [inmodocs-pro
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcosvil01/marcosvil01/output/actividad-dark.svg">
   <img src="https://raw.githubusercontent.com/marcosvil01/marcosvil01/output/actividad-light.svg" alt="Actividad en GitHub durante los últimos 12 meses" width="100%">
 </picture>
-
+<br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcosvil01/marcosvil01/master/assets/stack-dark.svg">
   <img src="assets/stack-light.svg" alt="Stack: TypeScript, JavaScript, Python, Java, React, Next.js, Vite, Tailwind CSS, Svelte, Astro, Node.js, NestJS, Express, Fastify, Supabase, PostgreSQL, MariaDB, SQLite, Redis, Docker, Linux, Nginx, Traefik, Cloudflare, GitHub Actions y más" width="100%">
