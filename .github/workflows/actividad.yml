@@ -1,5 +1,7 @@
 name: Actividad
 
+# Solo se ejecuta a diario, a mano o al cambiar el script en master.
+# Nunca con pull requests: el código de terceros no llega a ver el token.
 on:
   schedule:
     - cron: "17 4 * * *"
@@ -18,15 +20,19 @@ concurrency:
 jobs:
   tarjeta:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # Acciones fijadas a un commit concreto (v7.0.1 y v7.2.0): una etiqueta movida no puede colar código.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 22
       - run: node scripts/actividad.mjs --check
       - name: Generar tarjeta
         env:
-          # Token de solo lectura con acceso a los repos privados (solo se publican cifras, no nombres).
+          # Token de solo lectura (Contents: Read-only). Solo existe en este paso y solo se publican cifras.
           GH_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: node scripts/actividad.mjs out
       # Rama aparte con un solo commit: el historial de master no se llena de commits del bot.

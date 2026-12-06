@@ -28,31 +28,7 @@ También: [valida-es](https://github.com/marcosvil01/valida-es) · [inmodocs-pro
   <img src="https://raw.githubusercontent.com/marcosvil01/marcosvil01/output/actividad-light.svg" alt="Actividad en GitHub durante los últimos 12 meses" width="100%">
 </picture>
 
-### Stack
-
-<table>
-  <tr>
-    <td><b>Lenguajes</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=ts,js,py,java" alt="TypeScript, JavaScript, Python, Java"></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,svelte,astro" alt="React, Next.js, Vite, Tailwind CSS, Svelte, Astro"></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,supabase" alt="Node.js, NestJS, Express, Supabase"><br><sub>También Fastify, Zod, BullMQ y APIs REST y SOAP</sub></td>
-  </tr>
-  <tr>
-    <td><b>Datos</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis" alt="PostgreSQL, MySQL/MariaDB, SQLite, Redis"><br><sub>También MariaDB, Drizzle y TypeORM</sub></td>
-  </tr>
-  <tr>
-    <td><b>Infraestructura</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,githubactions,git" alt="Docker, Linux, Nginx, Cloudflare, GitHub Actions, Git"><br><sub>También Traefik y servidores VPS propios</sub></td>
-  </tr>
-  <tr>
-    <td><b>Calidad</b></td>
-    <td><img height="40" src="https://skillicons.dev/icons?i=vitest,jest" alt="Vitest, Jest"><br><sub>También Playwright para pruebas en navegador</sub></td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcosvil01/marcosvil01/master/assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack: TypeScript, JavaScript, Python, Java, React, Next.js, Vite, Tailwind CSS, Svelte, Astro, Node.js, NestJS, Express, Fastify, Supabase, PostgreSQL, MariaDB, SQLite, Redis, Docker, Linux, Nginx, Traefik, Cloudflare, GitHub Actions y más" width="100%">
+</picture>
