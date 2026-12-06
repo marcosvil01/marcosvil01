@@ -23,8 +23,6 @@ Desarrollo paneles de gestión, automatizaciones e integraciones para empresas q
 
 También: [valida-es](https://github.com/marcosvil01/valida-es) · [inmodocs-pro](https://github.com/marcosvil01/inmodocs-pro) · [zombieland](https://github.com/marcosvil01/zombieland) · [trabajos para clientes →](https://marcosvil.com/#proyectos)
 
-### Actividad
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcosvil01/marcosvil01/output/actividad-dark.svg">
   <img src="https://raw.githubusercontent.com/marcosvil01/marcosvil01/output/actividad-light.svg" alt="Actividad en GitHub durante los últimos 12 meses" width="100%">
