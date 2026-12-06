@@ -1,0 +1,43 @@
+name: Actividad
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [scripts/actividad.mjs, .github/workflows/actividad.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actividad
+  cancel-in-progress: true
+
+jobs:
+  tarjeta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/actividad.mjs --check
+      - name: Generar tarjeta
+        env:
+          # Token de solo lectura con acceso a los repos privados (solo se publican cifras, no nombres).
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GH_TOKEN }}
+        run: node scripts/actividad.mjs out
+      # Rama aparte con un solo commit: el historial de master no se llena de commits del bot.
+      - name: Publicar en la rama output
+        working-directory: out
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b output
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -qm "Tarjeta de actividad"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
