@@ -27,7 +27,7 @@ jobs:
       - name: Generar tarjeta
         env:
           # Token de solo lectura con acceso a los repos privados (solo se publican cifras, no nombres).
-          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GH_TOKEN }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: node scripts/actividad.mjs out
       # Rama aparte con un solo commit: el historial de master no se llena de commits del bot.
       - name: Publicar en la rama output
