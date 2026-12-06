@@ -30,4 +30,29 @@ También: [valida-es](https://github.com/marcosvil01/valida-es) · [inmodocs-pro
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,tailwind,mysql,sqlite,supabase,docker,linux,cloudflare,githubactions&perline=13" alt="TypeScript, React, Next.js, Node.js, NestJS, Tailwind, MariaDB/MySQL, SQLite, Supabase, Docker, Linux, Cloudflare, GitHub Actions">
+<table>
+  <tr>
+    <td><b>Lenguajes</b></td>
+    <td><img height="40" src="https://skillicons.dev/icons?i=ts,js,py,java" alt="TypeScript, JavaScript, Python, Java"></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img height="40" src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,svelte,astro" alt="React, Next.js, Vite, Tailwind CSS, Svelte, Astro"></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,supabase" alt="Node.js, NestJS, Express, Supabase"><br><sub>También Fastify, Zod, BullMQ y APIs REST y SOAP</sub></td>
+  </tr>
+  <tr>
+    <td><b>Datos</b></td>
+    <td><img height="40" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis" alt="PostgreSQL, MySQL/MariaDB, SQLite, Redis"><br><sub>También MariaDB, Drizzle y TypeORM</sub></td>
+  </tr>
+  <tr>
+    <td><b>Infraestructura</b></td>
+    <td><img height="40" src="https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,githubactions,git" alt="Docker, Linux, Nginx, Cloudflare, GitHub Actions, Git"><br><sub>También Traefik y servidores VPS propios</sub></td>
+  </tr>
+  <tr>
+    <td><b>Calidad</b></td>
+    <td><img height="40" src="https://skillicons.dev/icons?i=vitest,jest" alt="Vitest, Jest"><br><sub>También Playwright para pruebas en navegador</sub></td>
+  </tr>
+</table>
