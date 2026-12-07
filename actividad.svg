@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="292" viewBox="0 0 880 292" role="img" aria-label="Actividad en GitHub: 2.382 commits en los últimos 12 meses en 31 proyectos">
+<defs>
+  <radialGradient id="fa" cx="1" cy="0" r=".8"><stop offset="0" stop-color="#3B5BDB" stop-opacity=".42"/><stop offset="1" stop-color="#3B5BDB" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fb" cx="1" cy="1" r=".65"><stop offset="0" stop-color="#14B8A6" stop-opacity=".22"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+  <pattern id="pt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#fff" fill-opacity=".07"/></pattern>
+  <linearGradient id="mg"><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="mk"><rect width="880" height="292" fill="url(#mg)"/></mask>
+  <clipPath id="cl"><rect width="880" height="292" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#cl)">
+  <rect width="880" height="292" fill="#0B1020"/>
+  <rect width="880" height="292" fill="url(#fa)"/>
+  <rect width="880" height="292" fill="url(#fb)"/>
+  <rect width="880" height="292" fill="url(#pt)" mask="url(#mk)"/>
+</g>
+<rect x=".5" y=".5" width="879" height="291" rx="15.5" fill="none" stroke="#fff" stroke-opacity=".09"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="182" x2="0" y2="64"><stop offset="0" stop-color="#3B5BDB"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <text x="32" y="46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#7DD3C0">actividad<tspan fill="#5B6782"> · últimos 12 meses</tspan></text>
+  <text x="30" y="122" font-size="62" font-weight="700" letter-spacing="-2" fill="#EEF2FA">2.382<tspan dx="12" font-size="18" font-weight="500" letter-spacing="0" fill="#8E99B3">commits</tspan></text>
+  <text x="32" y="156" font-size="15" fill="#8E99B3">en 31 proyectos, privados incluidos</text>
+  <circle cx="37" cy="181" r="4" fill="#34D399"/><circle cx="37" cy="181" r="8" fill="#34D399" fill-opacity=".18"/>
+  <text x="52" y="186" font-size="15" font-weight="500" fill="#EEF2FA">10 proyectos activos este mes</text>
+  <rect x="411.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="411.0" y="176" width="23.0" height="6" rx="5" fill="url(#g)"><title>ene: 43 commits</title></rect><text x="422.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">ene</text>
+  <rect x="448.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="448.0" y="160" width="23.0" height="22" rx="5" fill="url(#g)"><title>feb: 144 commits</title></rect><text x="459.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">feb</text>
+  <rect x="485.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="485.0" y="110" width="23.0" height="72" rx="5" fill="url(#g)"><title>mar: 475 commits</title></rect><text x="496.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">mar</text>
+  <rect x="522.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="522.0" y="164" width="23.0" height="18" rx="5" fill="url(#g)"><title>abr: 121 commits</title></rect><text x="533.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">abr</text>
+  <rect x="559.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="559.0" y="167" width="23.0" height="15" rx="5" fill="url(#g)"><title>may: 99 commits</title></rect><text x="570.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">may</text>
+  <rect x="596.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="596.0" y="177" width="23.0" height="5" rx="5" fill="url(#g)"><title>jun: 1 commits</title></rect><text x="607.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">jun</text>
+  <rect x="633.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><text x="644.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">jul</text>
+  <rect x="670.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="670.0" y="171" width="23.0" height="11" rx="5" fill="url(#g)"><title>ago: 73 commits</title></rect><text x="681.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">ago</text>
+  <rect x="707.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><text x="718.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">sep</text>
+  <rect x="744.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="744.0" y="169" width="23.0" height="13" rx="5" fill="url(#g)"><title>oct: 87 commits</title></rect><text x="755.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">oct</text>
+  <rect x="781.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="781.0" y="98" width="23.0" height="84" rx="5" fill="url(#g)"><title>nov: 556 commits</title></rect><text x="792.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5B6782">nov</text>
+  <rect x="818.0" y="64" width="23.0" height="118" rx="5" fill="#fff" fill-opacity=".035"/><rect x="818.0" y="64" width="23.0" height="118" rx="5" fill="url(#g)" filter="url(#glow)" opacity=".7"/><rect x="818.0" y="64" width="23.0" height="118" rx="5" fill="url(#g)"><title>dic: 783 commits</title></rect><text x="829.5" y="55" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8E99B3">783</text><text x="829.5" y="202" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#EEF2FA">dic</text>
+  <line x1="32" y1="220" x2="848" y2="220" stroke="#fff" stroke-opacity=".08"/>
+  <text x="32" y="258" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#7DD3C0">último trabajo<tspan fill="#5B6782"> público</tspan></text>
+  <g transform="translate(236.0 238)"><rect width="155.4" height="30" rx="15" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".09"/><circle cx="16" cy="15" r="3" fill="#7DD3C0"/><text x="26" y="19.5" font-size="13" font-weight="600" fill="#EEF2FA">menu-semanal<tspan dx="8" font-size="12" font-weight="400" fill="#8E99B3">hoy</tspan></text></g><g transform="translate(399.4 238)"><rect width="184.9" height="30" rx="15" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".09"/><circle cx="16" cy="15" r="3" fill="#7DD3C0"/><text x="26" y="19.5" font-size="13" font-weight="600" fill="#EEF2FA">verifactu-simulador<tspan dx="8" font-size="12" font-weight="400" fill="#8E99B3">ayer</tspan></text></g><g transform="translate(592.2 238)"><rect width="206.0" height="30" rx="15" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".09"/><circle cx="16" cy="15" r="3" fill="#7DD3C0"/><text x="26" y="19.5" font-size="13" font-weight="600" fill="#EEF2FA">carta-alergenos<tspan dx="8" font-size="12" font-weight="400" fill="#8E99B3">hace 3 días</tspan></text></g>
+  <text x="848" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#5B6782">actualizado 7 dic 2026</text>
+</g>
+</svg>
