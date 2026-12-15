@@ -33,16 +33,26 @@ async function datos(token, now) {
   const ms = meses(now);
   const hist = ms.map((x, i) => `m${i}:history(since:"${x.since.toISOString()}",until:"${x.until.toISOString()}"){totalCount}`).join(" ");
   const r30 = new Date(now - 30 * DAY).toISOString();
-  const query = `{user(login:"${USER}"){repositories(first:100,ownerAffiliations:OWNER,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){nodes{name isPrivate pushedAt defaultBranchRef{target{... on Commit{r30:history(since:"${r30}"){totalCount} ${hist}}}}}}}}`;
-  const res = await fetch("https://api.github.com/graphql", {
-    method: "POST",
-    headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": "perfil-actividad" },
-    body: JSON.stringify({ query }),
-  });
-  const json = await res.json();
-  if (!res.ok || json.errors) throw new Error(`GitHub API ${res.status}: ${JSON.stringify(json.errors ?? json.message)}`);
+  // De 20 en 20: con 100 repos de golpe GitHub corta a los 10 s y devuelve un 502 en HTML.
+  const todos = [];
+  for (let after = null; ;) {
+    const query = `{user(login:"${USER}"){repositories(first:20${after ? `,after:"${after}"` : ""},ownerAffiliations:OWNER,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){pageInfo{hasNextPage endCursor} nodes{name isPrivate pushedAt defaultBranchRef{target{... on Commit{r30:history(since:"${r30}"){totalCount} ${hist}}}}}}}}`;
+    const res = await fetch("https://api.github.com/graphql", {
+      method: "POST",
+      headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": "perfil-actividad" },
+      body: JSON.stringify({ query }),
+    });
+    const texto = await res.text();
+    let json;
+    try { json = JSON.parse(texto); } catch { throw new Error(`GitHub API ${res.status}: respuesta no JSON: ${texto.slice(0, 120)}`); }
+    if (!res.ok || json.errors) throw new Error(`GitHub API ${res.status}: ${JSON.stringify(json.errors ?? json.message)}`);
+    const { nodes, pageInfo } = json.data.user.repositories;
+    todos.push(...nodes);
+    if (!pageInfo.hasNextPage) break;
+    after = pageInfo.endCursor;
+  }
   // El repo del perfil se excluye: sus commits son del bot.
-  const repos = json.data.user.repositories.nodes.filter((r) => r.name !== USER);
+  const repos = todos.filter((r) => r.name !== USER);
   const porMes = ms.map(() => 0);
   let proyectos = 0, activos = 0;
   for (const r of repos) {
